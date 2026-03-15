@@ -1,0 +1,22 @@
+1. TODO:Solid index buffer, vertex buffer, part buffer
+
+2. HOTOVO: (M) Modelovací transforamce = model space -> world space
+
+3. HOTOVO: (V) View transformace (kamera) = world space -> view space
+
+4. HOTOVO: (P) Projekční transformace (persp/ortho) = view space -> clip space
+
+5. TODO: Ořezání - fast clip, ořezání podle Z, ořezání x, y
+
+6. HOTOVO: Dehomogenizaci -> NDC
+
+7. HOTOVO: Transformace do okna
+
+8. TODO: Rasterizace
+
+9. TODO: Viditelnost - ZBuffer
+
+
+Osvětlění
+textury
+interpolace atd.
